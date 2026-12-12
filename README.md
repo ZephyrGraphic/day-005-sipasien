@@ -2,6 +2,20 @@
 
 Hari ke-5 Program 365 Aplikasi Enterprise. Aplikasi klinik pratama: pendaftaran pasien (no. rekam medis otomatis, NIK unik 16 digit), antrean per poli per hari, pemeriksaan dokter (tanda vital, diagnosis wajib, resep dengan pengurangan stok obat atomik + cek kedaluwarsa), tagihan otomatis (jasa dokter + obat), pembayaran (Tunai/QRIS/Transfer/BPJS), dashboard KPI, ekspor CSV, RBAC, dan audit log.
 
+## Screenshot
+
+**Halaman login**
+
+![Halaman login](docs/screenshots/login.png)
+
+**Dashboard klinik dan antrean kunjungan hari ini**
+
+![Dashboard klinik dan antrean kunjungan hari ini](docs/screenshots/dashboard.png)
+
+**Data pasien dan stok obat**
+
+![Data pasien dan stok obat](docs/screenshots/pasien.png)
+
 ## Menjalankan
 ```bash
 python3 app.py
